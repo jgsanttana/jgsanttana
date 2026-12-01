@@ -55,7 +55,7 @@ Meu nome é José Gabriel, concluí meu ensino médio e curso técnico no IFPE C
 ## 🌐 Idiomas
 
 - Português: Nativo
-- Inglês: Conhecimentos básicos
+- Inglês: Avançado
 
 ## 📫 Contato
 
