@@ -16,5 +16,5 @@ Concluí o ensino médio e o curso técnico no IFPE Campus Recife e, atualmente,
 ---
 "Sempre buscando aprender, desenvolver novas habilidades e transformar conhecimentos em soluções."
 
-<img width="1000" height="450" alt="aaf5ba5f8154b9abf8bbda6685992070" src="https://github.com/user-attachments/assets/656d5290-09db-4420-8f5a-9633619442aa" />
+<img width="540" height="304" alt="aaf5ba5f8154b9abf8bbda6685992070" src="https://github.com/user-attachments/assets/63cd5edc-7101-4fb2-b044-89eecf5e12fa" />
 
