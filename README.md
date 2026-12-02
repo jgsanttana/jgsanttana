@@ -1,6 +1,6 @@
 # Olá! Eu sou José Gabriel 👋
 
-Concluí o ensino médio e o curso técnico no IFPE Campus Recife e, atualmente, sou estudante de Análise e Desenvolvimento de Sistemas e técnico em Eletrônica, com experiência como estagiário na Grendes Lab&Geo. Possuo conhecimentos em redes e cibersegurança adquiridos em cursos da Cisco Networking Academy. Busco oportunidades para aplicar minhas habilidades técnicas e contribuir para o desenvolvimento de soluções inovadoras na área de tecnologia.
+Concluí o ensino médio e o curso técnico no IFPE Campus Recife e, atualmente, sou estudante de Análise e Desenvolvimento de Sistemas na Faculdade Senac pelo programa Embarque Digital, com experiência como estagiário na Grendes Lab&Geo. Possuo conhecimentos em redes e cibersegurança adquiridos em cursos da Cisco Networking Academy. Busco oportunidades para aplicar minhas habilidades técnicas e contribuir para o desenvolvimento de soluções inovadoras na área de tecnologia.
 
 <img width="50" height="50" alt="5968282" src="https://github.com/user-attachments/assets/3e16392b-1433-4668-a2df-6cda4e0c83c7"/>
 <img width="50" height="50" alt="Python-logo-notext svg" src="https://github.com/user-attachments/assets/cd53a3bf-0991-414a-8a0e-1d4917909c56"/>
